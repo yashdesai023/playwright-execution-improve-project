@@ -48,7 +48,7 @@ The following metrics demonstrate the tangible impact of the optimization strate
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/yashdesai023/playwright-execution-improve-project.git
 
 # Install dependencies
 npm install
